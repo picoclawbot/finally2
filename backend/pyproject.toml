@@ -1,0 +1,38 @@
+[project]
+name = "finally-backend"
+version = "0.1.0"
+description = "FinAlly AI Trading Workstation Backend"
+authors = [{name = "FinAlly Team"}]
+dependencies = [
+    "fastapi>=0.104.0",
+    "uvicorn[standard]>=0.24.0",
+    "sqlalchemy>=2.0.0",
+    "alembic>=1.13.0",
+    "pydantic>=2.5.0",
+    "pydantic-settings>=2.1.0",
+    "python-dotenv>=1.0.0",
+    "litellm>=1.30.0",
+    "aiohttp>=3.9.0",
+    "asyncio-mqtt>=0.11.0",
+    "redis>=5.0.0",
+    "python-multipart>=0.0.6",
+    "httpx>=0.25.0",
+    "websockets>=12.0",
+    "numpy>=1.26.0",
+    "pandas>=2.2.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4.0",
+    "pytest-asyncio>=0.23.0",
+    "httpx>=0.25.0",
+    "black>=23.0.0",
+    "isort>=5.12.0",
+    "flake8>=6.1.0",
+    "mypy>=1.8.0",
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
